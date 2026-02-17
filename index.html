@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wsite</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+  <div id="top"></div>
+
+  <header class="header">
+    <a href="#" class="logo" aria-label="Restaurant W.">
+      <img src="images/logo-w.png" alt="Logo W.">
+    </a>
+    <button class="menu" onclick="myFunction()" type="button">☰</button>
+    <nav id="myDropdown" class="nav contenu">
+      <a href="index.html">ACCUEIL</a>
+      <a href="about.html">A PROPOS</a>
+      <a href="suiviCom.html">SUIVI COMMANDE</a>
+      <a href="contact.html">CONTACT</a>
+      <a href="commande.html" class="btn">COMMANDER</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-text">
+          <h1>Bienvenue au <br>Restaurant W.</h1>
+          <p>Commandez en ligne chez nous<br>et nous vous livrons où que vous soyez !</p>
+          <a href="commande.html" class="btn hero-btn">COMMANDER</a>
+        </div>
+        <div class="col-lg-6 hero-image">
+          <img src="images/hero.png" alt="spirale">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="inticon">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-2 icon">
+          <i class=" fafa fa fa-3x fa-users mb-4"></i>
+          <h5>Master Chefs</h5>
+          <p>Des chefs expérimentés à votre service pour réaliser des mets succulents..</p>
+        </div>
+        <div class="col-lg-2 icon">
+          <i class="fafa fa fa-3x fa-coffee mb-4"></i>
+          <h5>Repas de qualité</h5>
+          <p>Tous nos plats sont préparés avec des ingrédients frais, locaux et naturels.</p>
+        </div>
+        <div class="col-lg-2 icon">
+          <i class="fafa fa fa-3x fa-cart-plus mb-4"></i>
+          <h5>Commande en ligne</h5>
+          <p>Commande rapide et sécurisée en ligne ou au +229 xx xx xx xx.</p>
+        </div>
+        <div class="col-lg-2 icon">
+          <i class=" fafa fa fa-3x fa-headphones mb-4"></i>
+          <h5>24/7 Suivi</h5>
+          <p>Suivi simple et rapide de toutes vos commandes en ligne.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Menu du Jour</h2>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="menu-box h-100 p-3">
+            <h5 class="menu-titre">Attièkè Poisson Fumé (APF)</h5>
+            <p class="menu-desc">L’attiéké poisson fumé est un plat ouest-africain composé de semoule de manioc légèrement fermentée et vapeur, servie avec du poisson fumé savoureux.</p>
+            <p class="menu-prix">FCFA 1000</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="menu-box h-100 p-3">
+            <h5 class="menu-titre">Télibô Crin-crin</h5>
+            <p class="menu-desc">Plat traditionnel de pâte de céréales accompagné d’une sauce de feuilles de crin-crin, souvent avec viande ou poisson.</p>
+            <p class="menu-prix">FCFA 800</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="menu-box h-100 p-3">
+            <h5 class="menu-titre">Agbéli Assrokouin</h5>
+            <p class="menu-desc">Plat à base de pâte de manioc fermentée cuite à la vapeur, généralement servi avec une sauce savoureuse ou du poisson.</p>
+            <p class="menu-prix">FCFA 800</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="menu-box h-100 p-3">
+            <h5 class="menu-titre">Cassoulet maison</h5>
+            <p class="menu-desc">Un plat traditionnel copieux avec viande de bœuf, saucisses et haricots blancs mijotés lentement pour révéler toutes les saveurs.</p>
+            <p class="menu-prix">FCFA 1200</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="menu-box h-100 p-3">
+            <h5 class="menu-titre">Riz au gras</h5>
+            <p class="menu-desc">Riz parfumé cuit avec des légumes frais et servi avec du poulet braisé. Un plat riche en saveurs et très nourrissant.</p>
+            <p class="menu-prix">FCFA 1000</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="menu-box h-100 p-3">
+            <h5 class="menu-titre">Sauce Blokôtô</h5>
+            <p class="menu-desc">Sauce traditionnelle riche en légumes et épices, accompagnée de riz, akassa ou pâte locale. Idéale pour les amateurs de plats authentiques.</p>
+            <p class="menu-prix">FCFA 1200</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="menu-box h-100 p-3">
+            <h5 class="menu-titre">Tapioca Au Lait</h5>
+            <p class="menu-desc">Dessert sucré à base de tapioca et mélangé au lait frais pour un goût crémeux et onctueux, parfait pour finir votre repas en douceur.</p>
+            <p class="menu-prix">FCFA 500</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="menu-box h-100 p-3">
+            <h5 class="menu-titre">Amiwo Poulet Braisé</h5>
+            <p class="menu-desc">Poulet tendre et juteux, mariné aux épices locales, servi avec pâte rouge.</p>
+            <p class="menu-prix">FCFA 1200</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="menu-box h-100 p-3">
+            <h5 class="menu-titre">Salade Fraîcheur</h5>
+            <p class="menu-desc">Mélange de légumes frais, tomates, concombre et carottes avec une vinaigrette maison légère.</p>
+            <p class="menu-prix">FCFA 800</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="testimony">
+    <div class="container">
+      <h2 class="text-center mb-4">Témoignages</h2>
+
+      <div id="testimonyCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+          data-bs-interval="1700">
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row g-3">
+
+              <div class="col-lg-4">
+                <div class="card p-3 h-100">
+                  <p>
+                    Le Restaurant W est devenu mon choix incontournable pour 
+                    les commandes à emporter. Car, leur menu diversifié satisfait 
+                    tous les palais, et le système de commande en ligne est très pratique. 
+                    Les saveurs sont authentiques et délicieuses, je ne peux que les recommander.
+                  </p>
+                  <h5>Paul</h5>
+                </div>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="card p-3 h-100">
+                  <p>
+                    J’ai eu l’occasion de tester le Restaurant W récemment 
+                    et j’ai été vraiment séduite par la qualité des ingrédients et l’originalité 
+                    de leurs plats. Les livraisons sont toujours ponctuelles, ce qui rend 
+                    l’expérience très satisfaisante. Je me réjouis de passer ma prochaine commande !
+                  </p>
+                  <h5>Alice</h5>
+                </div>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="card p-3 h-100">
+                  <p>
+                    Pour un événement particulier et très important, j’ai commandé chez 
+                    Restaurant W. et l’expérience a été remarquable. La présentation 
+                    était soignée, les mets délicieux et tous mes invités ont été conquis. 
+                    Un service que je recommande sans hésiter, autant pour les célébrations 
+                    que pour les repas de tous les jours.
+                  </p>
+                  <h5>Corinne</h5>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row g-3">
+
+              <div class="col-lg-4">
+                <div class="card p-3 h-100">
+                  <p>
+                    Le Restaurant W est devenu mon choix incontournable pour 
+                    les commandes à emporter. Car, leur menu diversifié satisfait 
+                    tous les palais, et le système de commande en ligne est très pratique. 
+                    Les saveurs sont authentiques et délicieuses, je ne peux que les recommander.
+                  </p>
+                  <h5>Paul</h5>
+                </div>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="card p-3 h-100">
+                  <p>
+                    J’ai eu l’occasion de tester le Restaurant W récemment 
+                    et j’ai été vraiment séduite par la qualité des ingrédients et l’originalité 
+                    de leurs plats. Les livraisons sont toujours ponctuelles, ce qui rend 
+                    l’expérience très satisfaisante. Je me réjouis de passer ma prochaine commande !
+                  </p>
+                  <h5>Alice</h5>
+                </div>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="card p-3 h-100">
+                  <p>
+                    Pour un événement particulier et très important, j’ai commandé chez 
+                    Restaurant W. et l’expérience a été remarquable. La présentation 
+                    était soignée, les mets délicieux et tous mes invités ont été conquis. 
+                    Un service que je recommande sans hésiter, autant pour les célébrations 
+                    que pour les repas de tous les jours.
+                  </p>
+                  <h5>Corinne</h5>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3">
+          <h4>Contact</h4>
+          <p><i class="fa fa-envelope-open-o me-3"></i>restow@xxxx.x</p>
+          <p><i class="fa fa-phone me-3"></i>+229 xx xx xx xx</p>
+        </div>
+        <div class="col-lg-3">
+          <h4>Heures d'ouvertures</h4>
+          <p>Tous les jours 09H - 21H</p>
+        </div>
+        <div class="col-lg-3">
+          <h4>Nos livraisons</h4>
+          <p>A partir de 12h</p>
+        </div>
+        <div class="col-lg-3">
+          <h4>Newsletter</h4>
+          <div class="newsletter">
+            <input class="form" type="text" placeholder="Votre email">
+            <button type="button" class="bouton">S'abonner</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+ <a href="#top" class="scroll-top">
+    <img src="images/toop.jpg" alt="Haut" />
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

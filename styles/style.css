@@ -1,0 +1,516 @@
+/* ============ Variables =============*/
+:root{
+  --bg:#ffffff;
+  --text:#1f2937;
+  --accent:#b8862a;
+  --border:#e5e7eb;
+}
+/*=================================================
+                Page Accueil
+==================================================*/
+/* ============ Body =============*/
+*{ box-sizing:border-box; }
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+/* ============ Header et Navbar =============*/
+.header{
+  width:100%;
+  height: 100px;
+  padding:18px 70px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  background-color: #ffffff;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+}
+.logo img{
+  height:150px;
+  width:auto;
+  display:block;
+}
+.menu{
+  display:none;
+  font-size:28px;
+  background:none;
+  border:none;
+  cursor:pointer;
+  z-index:1200;
+}
+.nav{
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+.nav a{
+  text-decoration:none;
+  color:var(--text);
+  font-weight:600;
+  font-size:14px;
+  padding:8px 10px;
+  border-radius:12px;
+  transition: background .2s ease, color .2s ease;
+}
+.nav a:hover{
+  background:rgb(224, 191, 9);
+  color:#111827;
+}
+.btn{
+  padding:10px 14px;
+  border-radius:12px;
+  border: 2px solid #e0bf09 !important;
+  font-weight:700;
+  text-decoration:none;
+  transition: background .2s ease, color .2s ease; 
+}
+/* ============ Section image hero =============*/
+.hero{
+  background-image: linear-gradient(transparent, rgba(20, 20, 20, 0.80)45%),url("../images/img2.jpg");
+  opacity: 0.9;
+  padding: 100px 0;
+  overflow: hidden;
+}
+.hero-text h1{
+  font-size: 3.2rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: rgba(177, 199, 111);
+  margin-bottom: 20px;
+}
+.hero-text p{
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 32px;
+  max-width: 480px;
+}
+.hero-btn{
+  background:#e0bf09 !important;
+  color:#000000;
+  padding: 14px 28px;
+  font-weight: 700;
+}
+.hero-image{
+  text-align: right;
+}
+.hero-image img{
+  max-width: 100%;
+  height: auto;
+  animation: spinSlow 60s linear infinite;
+  will-change: transform;
+}
+.inticon{
+  padding: 70px 90px 70px 90px;
+  background-image: linear-gradient( rgba(177, 199, 111, 0.80)5%,transparent);
+}
+.icon {
+  width: 250px !important;
+  border: 1px solid rgba(0,0,0,0.1);
+  flex: 1;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 8px ;
+  box-shadow: 8px -8px 0px -3px rgba(0,0,0,0.1) ;
+  transition: transform 0.3s ease;
+}
+div i{
+  color: #e0bf09; 
+}
+div .fafa {
+  font-size: 35px !important;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* ============ Section Menu du jour =============*/
+.menu h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #333;
+}
+.menu-box {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e0bf09;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.menu-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.menu-box .menu-titre {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #222;
+}
+.menu-box .menu-desc {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+.menu-box .menu-prix {
+  font-weight: bold;
+  color: #e0bf09;
+  font-size: 1rem;
+}
+/* ============ Section témoignage =============*/
+.testimony{
+  background-image: linear-gradient(transparent, rgba(177, 199, 111, 0.80)125%);
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-left: 70px;
+  padding-right: 70px;
+}
+.testimony .container h2{
+  text-align: center;
+  font-weight: normal;
+  font-family: Brush Script MT, Brush Script Std, cursive;
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+.card{
+  width: 350px !important;
+  border: 3px solid rgba(0,0,0,0.5);
+  flex: 1;
+  text-align: justify;
+  background: white;
+  border-radius: 10px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 25px !important;
+  padding-right: 25px !important;
+  margin: 10px ;
+  box-shadow: 8px -8px 0px -3px rgba(0,0,0,0.1) ;
+  transition: transform 0.3s ease;
+}
+/* ============ Footer =============*/
+footer{
+  background-color: rgba(0,0,0,0.8);
+  color: white;
+  padding: 20px;
+}
+footer h4{
+  color: white;
+}
+.newsletter {
+  position: relative; 
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 400px;
+}
+.form {
+  width: 100%;
+  padding: 1rem 3rem 1rem 1.5rem;
+  border: none;
+}
+.bouton{
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin-top: 0.5rem;
+  margin-right: 0.5rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border: 1px solid #e0bf09;
+  border-radius: 5px;
+  background-color: #e0bf09;
+}
+/* ============ Bouton Scroll =============*/
+.scroll-top {
+  position: fixed;
+  bottom: 10px;
+  right: 15px;
+  width: 40px;
+  height: 50px;
+  z-index: 1000;
+  display: block;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+.scroll-top:hover {
+  opacity: 1;
+}
+.scroll-top img {
+  width: 100%;
+  height: 100%;
+}
+/*=================================================
+                Page About
+==================================================*/
+.propos,
+.contact,
+.suivi,
+.commande{
+  background-image: linear-gradient(transparent, rgba(20, 20, 20, 0.80)45%),url("../images/img6.jpg");
+  opacity: 0.9;
+  padding: 100px 0;
+  overflow: hidden;
+}
+.propos h2,
+.contact h2,
+.suivi h2,
+.commande h2{
+  text-align: center;
+  font-weight: normal;
+  font-family: Brush Script MT, Brush Script Std, cursive;
+  font-size: 40px;
+  color: white;
+}
+.about{
+  padding: 70px;
+  font-size: 18px;
+  text-align: justify;
+}
+.imabout img{
+  width: 100%px;
+  display: block;
+  padding: 0%;
+}
+/*=================================================
+                Page Suivi commande
+==================================================*/
+.track-section {
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  background: #ffffff;
+}
+.track-box {
+  max-width: 450px;
+  width: 100%;
+  background: #f9fafb;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+.track-box h3 {
+  margin-bottom: 8px;
+}
+.track-box p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+.track-form {
+  display: flex;
+  gap: 10px;
+}
+.track-form input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+}
+.track-form input:focus {
+  border-color: rgba(177, 199, 111);
+}
+.track-form button {
+  background: rgba(177, 199, 111);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.track-form button:hover {
+  background: rgba(177, 199, 111);
+}
+.track-result {
+  margin-top: 15px;
+  font-weight: 500;
+}
+/*=================================================
+                Page Contact + Page Commande
+==================================================*/
+.contact-section,
+.commande-section {
+  padding: 60px 20px;
+  background: #f9fafb;
+  display: flex;
+  justify-content: center;
+}
+.contact-container,
+.commande-container{
+  background: #ffffff;
+  max-width: 600px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+}
+.contact-container p {
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+.contact-form,
+.commande-form{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+.form-row input {
+  flex: 1;
+}
+.contact-form input,
+.contact-form textarea, 
+.commande-form input,
+.commande-form textarea{
+  padding: 12px 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus,
+.commande-form input:focus,
+.commande-form textarea:focus {
+  border-color: rgba(177, 199, 111);
+  box-shadow: 0px 0 0 5px #ffffff;
+}
+.contact-form button,
+.commande-form button {
+  background: rgba(177, 199, 111); 
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact-form button:hover,
+.commande-form button:hover {
+  background: #e0bf09;
+}
+.commande-container p {
+  font-size: 12px;
+  color: red; #6b7280;
+  margin-top: 30px;
+  margin-bottom: 0px;
+  text-align: center;
+}
+/*=================================================
+               Responsive
+==================================================*/
+@media screen and (max-width: 576px) {
+  .hero-text h1 { 
+    font-size: 2rem; 
+  }
+  .hero-text p { 
+    font-size: 0.9rem; 
+  }
+  .btn, .hero-btn { 
+    font-size: 0.9rem; padding: 10px 18px; 
+  }
+  .header { 
+    padding: 10px 20px; 
+  }
+}
+@media screen and (min-width: 978px) {
+  .testimony .card {
+    width: 100% !important;
+    height: auto;            
+    min-height: 300px;       
+    margin: 15px auto;       
+    padding: 25px !important;
+  }
+  .testimony .row {
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 992px) {
+  .nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 55%;
+    height: auto;
+    background-color: #fff;
+    flex-direction: column;
+    gap: 30px;
+    padding: 100px 20px;
+    transition: right 0.3s ease;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+    z-index: 1000;
+  }
+  .nav.show {
+    right: 0;
+  }
+  .nav a {
+    font-size: 1rem;
+    padding: 10px 0;
+  } 
+  .menu{
+    display:block;
+  }
+  nav .btn{
+    padding:12px 16px !important;
+  }
+  .header { 
+    padding: 15px 30px; height: 80px; 
+  }
+  .hero-text h1 { 
+    font-size: 2.5rem; 
+  }
+  .hero-text p { 
+    max-width: 100%; font-size: 1rem; 
+  }
+  .inticon { 
+    padding: 40px 20px; flex-wrap: wrap; 
+  }
+  .icon { 
+    width: 100%; margin: 10px 0; 
+  }
+  .menu-box { 
+    margin: 10px 0; 
+  }
+  .testimony .card { 
+    width: 100% !important; margin: 10px 0; 
+  }
+}
+@media screen and (max-width: 1195px) {
+  .inticon .row {
+    display: flex;
+    flex-wrap: wrap;      
+    justify-content: center;
+  }
+  .inticon .icon {
+    flex: 0 0 48%;        
+    max-width: 48%;
+    margin: 10px 1%;   
+  }
+}
+@media screen and (max-width: 1200px) {
+  .header { padding: 18px 50px; }
+  .hero { padding: 80px 0; }
+  .inticon { padding: 50px 40px; }
+}
